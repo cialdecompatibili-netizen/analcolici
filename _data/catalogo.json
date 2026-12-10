@@ -2150,6 +2150,177 @@
           "descrizione_completa": "The **Digestivi Box 0%** brings together four non-alcoholic after-dinner liqueurs in a ready-to-give gift box: **Nocino, Coffee Cream, Mirto and Liquorice**.\n\n### What's inside\n\n- **Nocino 0%**: green walnut husk, cinnamon and cloves\n- **Coffee Cream Liqueur 0%**: espresso and velvety cream\n- **Mirto 0%**: Sardinian-style myrtle berries, aromatic and balsamic\n- **Liquorice Liqueur 0%**: liquorice root, black and silky, bittersweet\n\n### How and when to enjoy them\n\n- **As a gift** for anyone who loves digestifs but doesn't drink alcohol\n- **After dinner**, well chilled in a small glass or over ice\n- **Over ice cream** and in desserts\n\n### Pairing ideas\n\nA gift that goes well with **dark chocolate**, **nuts**, **tiramisu**, **aged cheeses** and **ice cream**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, all four liqueurs are 0%.\n\n**How should I store them?** In a cool place away from light; once opened, in the fridge."
         }
       }
+    },
+    {
+      "tipo": "fisico",
+      "id": "mirto-riserva-0",
+      "nome": "Mirto 0% Riserva",
+      "categoria": "liquori-0",
+      "prezzo_centesimi": 3490,
+      "descrizione": "Selezione premium di mirto in stile sardo: più profondo e persistente, aromatico e balsamico.",
+      "descrizione_completa": "**Mirto 0% Riserva**: Selezione premium di mirto in stile sardo: più profondo e persistente, aromatico e balsamico.\n\n### Profilo e sapore\n\n- **Bacche di mirto**: aromatiche e balsamiche\n- **Macchia mediterranea**: resina e sottobosco\n- **Colore**: rosso-viola profondo\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **formaggi stagionati, dolci sardi, cioccolato fondente e arrosti**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/mirto-riserva-0.webp",
+      "icona": "🍷",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Mirto 0% Reserve",
+          "descrizione": "Premium selection of Sardinian-style mirto: deeper and longer, aromatic and balsamic.",
+          "descrizione_completa": "**Mirto 0% Reserve**: premium selection of Sardinian-style mirto: deeper and longer, aromatic and balsamic.\n\n### Profile and flavour\n\n- **Myrtle berries**: aromatic and balsamic\n- **Mediterranean scrub**: resin and woodland\n- **Colour**: deep red-purple\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **aged cheeses, Sardinian sweets, dark chocolate and roast meats**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "nocino-riserva-0",
+      "nome": "Nocino 0% Riserva",
+      "categoria": "liquori-0",
+      "prezzo_centesimi": 3990,
+      "descrizione": "Selezione premium di nocino analcolico: mallo di noci verdi, cannella e chiodi di garofano, profilo più pieno.",
+      "descrizione_completa": "**Nocino 0% Riserva**: Selezione premium di nocino analcolico: mallo di noci verdi, cannella e chiodi di garofano, profilo più pieno.\n\n### Profilo e sapore\n\n- **Mallo di noci verdi**: il cuore del nocino, piacevolmente amaro\n- **Cannella**: nota calda e dolce\n- **Chiodi di garofano**: spezia profonda che dà lunghezza\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **cioccolato fondente, frutta secca, dolci al forno e formaggi stagionati**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/nocino-riserva-0.webp",
+      "icona": "🍷",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Nocino 0% Reserve",
+          "descrizione": "Premium non-alcoholic nocino: green walnut husk, cinnamon and cloves, with a fuller profile.",
+          "descrizione_completa": "**Nocino 0% Reserve**: premium non-alcoholic nocino: green walnut husk, cinnamon and cloves, with a fuller profile.\n\n### Profile and flavour\n\n- **Green walnut husk**: the heart of nocino, pleasantly bitter\n- **Cinnamon**: a warm, sweet note\n- **Cloves**: deep spice that adds length\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **dark chocolate, nuts, baked desserts and aged cheeses**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "crema-caffe-riserva-0",
+      "nome": "Crema al Caffè 0% Riserva",
+      "categoria": "liquori-0",
+      "prezzo_centesimi": 3990,
+      "descrizione": "Selezione premium di crema al caffè analcolica: espresso intenso e crema vellutata.",
+      "descrizione_completa": "**Crema al Caffè 0% Riserva**: Selezione premium di crema al caffè analcolica: espresso intenso e crema vellutata.\n\n### Profilo e sapore\n\n- **Espresso**: aroma tostato intenso\n- **Crema vellutata**: corpo morbido e rotondo\n- **Dolcezza**: equilibrata, mai stucchevole\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **tiramisù, cioccolato fondente, biscotti secchi e gelato**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/crema-caffe-riserva-0.webp",
+      "icona": "🍷",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Coffee Cream 0% Reserve",
+          "descrizione": "Premium non-alcoholic coffee cream: intense espresso and velvety cream.",
+          "descrizione_completa": "**Coffee Cream 0% Reserve**: premium non-alcoholic coffee cream: intense espresso and velvety cream.\n\n### Profile and flavour\n\n- **Espresso**: intense roasted aroma\n- **Velvety cream**: soft, round body\n- **Sweetness**: balanced, never cloying\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **tiramisu, dark chocolate, dry biscuits and ice cream**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "amaro-riserva-0",
+      "nome": "Amaro 0% Riserva",
+      "categoria": "liquori-0",
+      "prezzo_centesimi": 4490,
+      "descrizione": "Selezione premium di amaro analcolico: genziana, rabarbaro ed erbe officinali, dal carattere deciso.",
+      "descrizione_completa": "**Amaro 0% Riserva**: Selezione premium di amaro analcolico: genziana, rabarbaro ed erbe officinali, dal carattere deciso.\n\n### Profilo e sapore\n\n- **Genziana**: amaro netto e profondo\n- **Rabarbaro**: nota affumicata e dolce\n- **Erbe officinali**: aromatiche e complesse\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **cioccolato fondente, agrumi e formaggi stagionati**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/amaro-riserva-0.webp",
+      "icona": "🍷",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Amaro 0% Reserve",
+          "descrizione": "Premium non-alcoholic amaro: gentian, rhubarb and medicinal herbs, with a bold character.",
+          "descrizione_completa": "**Amaro 0% Reserve**: premium non-alcoholic amaro: gentian, rhubarb and medicinal herbs, with a bold character.\n\n### Profile and flavour\n\n- **Gentian**: sharp, deep bitterness\n- **Rhubarb**: a smoky, sweet note\n- **Medicinal herbs**: aromatic and complex\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **dark chocolate, citrus and aged cheeses**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "gin-botanico-riserva-0",
+      "nome": "Gin Botanico 0% Riserva",
+      "categoria": "distillati-0",
+      "prezzo_centesimi": 4990,
+      "descrizione": "Distillato analcolico stile gin, selezione premium: ginepro, agrumi e spezie.",
+      "descrizione_completa": "**Gin Botanico 0% Riserva**: Distillato analcolico stile gin, selezione premium: ginepro, agrumi e spezie.\n\n### Profilo e sapore\n\n- **Ginepro**: la nota secca e resinosa\n- **Agrumi**: scorze fresche e luminose\n- **Spezie**: finale aromatico\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **tonica premium con scorza di limone, cetriolo e basilico**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/gin-botanico-riserva-0.webp",
+      "icona": "🥃",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Botanical Gin 0% Reserve",
+          "descrizione": "Premium gin-style non-alcoholic spirit: juniper, citrus and spices.",
+          "descrizione_completa": "**Botanical Gin 0% Reserve**: premium gin-style non-alcoholic spirit: juniper, citrus and spices.\n\n### Profile and flavour\n\n- **Juniper**: the dry, resinous note\n- **Citrus**: fresh, bright zest\n- **Spices**: an aromatic finish\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **premium tonic with a lemon peel, cucumber and basil**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "spumante-riserva-0",
+      "nome": "Spumante 0% Riserva",
+      "categoria": "bollicine-0",
+      "prezzo_centesimi": 5990,
+      "descrizione": "Spumante analcolico selezione premium: secco, fruttato, dalle bollicine fini.",
+      "descrizione_completa": "**Spumante 0% Riserva**: Spumante analcolico selezione premium: secco, fruttato, dalle bollicine fini.\n\n### Profilo e sapore\n\n- **Secco**: fresco e pulito\n- **Fruttato**: note di mela e agrumi\n- **Bollicine fini**: elegante in bicchiere\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **aperitivi, antipasti, pesce e dolci leggeri**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/spumante-riserva-0.webp",
+      "icona": "🥂",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Sparkling 0% Reserve",
+          "descrizione": "Premium non-alcoholic sparkling wine: dry, fruity, with fine bubbles.",
+          "descrizione_completa": "**Sparkling 0% Reserve**: premium non-alcoholic sparkling wine: dry, fruity, with fine bubbles.\n\n### Profile and flavour\n\n- **Dry**: fresh and clean\n- **Fruity**: apple and citrus notes\n- **Fine bubbles**: elegant in the glass\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **aperitifs, starters, fish and light desserts**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "rum-riserva-0",
+      "nome": "Rum Style 0% Riserva",
+      "categoria": "distillati-0",
+      "prezzo_centesimi": 6990,
+      "descrizione": "Distillato analcolico stile rum, selezione premium: vaniglia, caramello e spezie.",
+      "descrizione_completa": "**Rum Style 0% Riserva**: Distillato analcolico stile rum, selezione premium: vaniglia, caramello e spezie.\n\n### Profilo e sapore\n\n- **Vaniglia**: dolce e rotonda\n- **Caramello**: nota calda e tostata\n- **Spezie**: finale lungo\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **cioccolato, frutta tropicale e dolci**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/rum-riserva-0.webp",
+      "icona": "🥃",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Rum Style 0% Reserve",
+          "descrizione": "Premium rum-style non-alcoholic spirit: vanilla, caramel and spices.",
+          "descrizione_completa": "**Rum Style 0% Reserve**: premium rum-style non-alcoholic spirit: vanilla, caramel and spices.\n\n### Profile and flavour\n\n- **Vanilla**: sweet and round\n- **Caramel**: a warm, toasted note\n- **Spices**: a long finish\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **chocolate, tropical fruit and desserts**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "tequila-riserva-0",
+      "nome": "Tequila Style 0% Riserva",
+      "categoria": "distillati-0",
+      "prezzo_centesimi": 7990,
+      "descrizione": "Distillato analcolico stile tequila, selezione premium: agave, note erbacee e pepe.",
+      "descrizione_completa": "**Tequila Style 0% Riserva**: Distillato analcolico stile tequila, selezione premium: agave, note erbacee e pepe.\n\n### Profilo e sapore\n\n- **Agave**: dolce e vegetale\n- **Note erbacee e agrumate**: fresche\n- **Pepe**: finale speziato\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **lime, sale e piatti speziati**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/tequila-riserva-0.webp",
+      "icona": "🥃",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Tequila Style 0% Reserve",
+          "descrizione": "Premium tequila-style non-alcoholic spirit: agave, herbal notes and pepper.",
+          "descrizione_completa": "**Tequila Style 0% Reserve**: premium tequila-style non-alcoholic spirit: agave, herbal notes and pepper.\n\n### Profile and flavour\n\n- **Agave**: sweet and vegetal\n- **Herbal and citrus notes**: fresh\n- **Pepper**: a spicy finish\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **lime, salt and spicy dishes**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "whisky-riserva-0",
+      "nome": "Whisky Style 0% Riserva",
+      "categoria": "distillati-0",
+      "prezzo_centesimi": 9900,
+      "descrizione": "Distillato analcolico stile whisky, selezione premium: legno tostato, vaniglia e spezie.",
+      "descrizione_completa": "**Whisky Style 0% Riserva**: Distillato analcolico stile whisky, selezione premium: legno tostato, vaniglia e spezie.\n\n### Profilo e sapore\n\n- **Legno tostato**: nota calda e profonda\n- **Vaniglia**: morbida e rotonda\n- **Spezie**: finale lungo e persistente\n\n### Come gustarlo\n\n- **Liscio** o con ghiaccio, in un bicchiere ben freddo\n- **Da regalare** a chi apprezza i prodotti pregiati senza alcol\n\n### Abbinamenti\n\nSi abbina a **cioccolato fondente, frutta secca e formaggi stagionati**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, è un prodotto 0%.\n\n**Come si conserva?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/whisky-riserva-0.webp",
+      "icona": "🥃",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Whisky Style 0% Reserve",
+          "descrizione": "Premium whisky-style non-alcoholic spirit: toasted wood, vanilla and spices.",
+          "descrizione_completa": "**Whisky Style 0% Reserve**: premium whisky-style non-alcoholic spirit: toasted wood, vanilla and spices.\n\n### Profile and flavour\n\n- **Toasted wood**: a warm, deep note\n- **Vanilla**: soft and round\n- **Spices**: a long, lasting finish\n\n### How to enjoy it\n\n- **Neat** or over ice, in a well-chilled glass\n- **As a gift** for anyone who appreciates fine alcohol-free products\n\n### Pairing ideas\n\nIt pairs with **dark chocolate, nuts and aged cheeses**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, it is a 0% product.\n\n**How should I store it?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
     }
   ]
 }
