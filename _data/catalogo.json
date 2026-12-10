@@ -2131,6 +2131,25 @@
           "nome": "Spritz Syrup"
         }
       }
+    },
+    {
+      "tipo": "fisico",
+      "id": "box-digestivi-0",
+      "nome": "Box Digestivi 0%",
+      "categoria": "box-regalo-0",
+      "prezzo_centesimi": 4990,
+      "descrizione": "Quattro liquori 0% da fine pasto in confezione regalo: Nocino, Crema al Caffè, Mirto e Liquirizia.",
+      "descrizione_completa": "Il **Box Digestivi 0%** raccoglie quattro liquori analcolici da fine pasto in una confezione regalo pronta da donare: **Nocino, Crema al Caffè, Mirto e Liquirizia**.\n\n### Cosa contiene\n\n- **Nocino 0%**: mallo di noci verdi, cannella e chiodi di garofano\n- **Crema al Caffè 0%**: espresso e crema vellutata\n- **Mirto 0%**: bacche di mirto in stile sardo, aromatico e balsamico\n- **Liquore alla Liquirizia 0%**: radice di liquirizia, nero e setoso, dolce-amaro\n\n### Come e quando gustarli\n\n- **Da regalare** a chi ama i digestivi ma non beve alcol\n- **A fine pasto**, ben freddi in un bicchierino o con ghiaccio\n- **Sul gelato** e nei dolci\n\n### Abbinamenti\n\nUn regalo che sta bene con **cioccolato fondente**, **frutta secca**, **tiramisù**, **formaggi stagionati** e **gelato**.\n\n### Domande frequenti\n\n**Contiene alcol?** No, tutti e quattro i liquori sono 0%.\n\n**Come si conservano?** In luogo fresco e al riparo dalla luce; dopo l'apertura in frigorifero.",
+      "immagine": "assets/images/prodotti/box-digestivi-0.webp",
+      "icona": "🎁",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Digestivi Box 0%",
+          "descrizione": "Four 0% after-dinner liqueurs in a gift box: Nocino, Coffee Cream, Mirto and Liquorice.",
+          "descrizione_completa": "The **Digestivi Box 0%** brings together four non-alcoholic after-dinner liqueurs in a ready-to-give gift box: **Nocino, Coffee Cream, Mirto and Liquorice**.\n\n### What's inside\n\n- **Nocino 0%**: green walnut husk, cinnamon and cloves\n- **Coffee Cream Liqueur 0%**: espresso and velvety cream\n- **Mirto 0%**: Sardinian-style myrtle berries, aromatic and balsamic\n- **Liquorice Liqueur 0%**: liquorice root, black and silky, bittersweet\n\n### How and when to enjoy them\n\n- **As a gift** for anyone who loves digestifs but doesn't drink alcohol\n- **After dinner**, well chilled in a small glass or over ice\n- **Over ice cream** and in desserts\n\n### Pairing ideas\n\nA gift that goes well with **dark chocolate**, **nuts**, **tiramisu**, **aged cheeses** and **ice cream**.\n\n### Frequently asked questions\n\n**Does it contain alcohol?** No, all four liqueurs are 0%.\n\n**How should I store them?** In a cool place away from light; once opened, in the fridge."
+        }
+      }
     }
   ]
 }
